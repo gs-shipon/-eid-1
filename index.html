@@ -1,0 +1,1315 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ঈদ মোবারক — Ultra-Premium Eid Mubarak 2026</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@400;600;700;900&family=Cinzel+Decorative:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap"
+    rel="stylesheet"
+  />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            gold: {
+              50: '#fef9e7',
+              100: '#fdeaa8',
+              200: '#f9d057',
+              300: '#f0c040',
+              400: '#d4af37',
+              500: '#b8960c',
+              600: '#8a6e09',
+              700: '#5c4806',
+              800: '#3e2f04',
+              900: '#2a1e02',
+            },
+            emerald: {
+              950: '#020f06',
+              900: '#051a0b',
+              800: '#0a2e12',
+              700: '#0f4520',
+              600: '#155d2a',
+              500: '#16a34a',
+            },
+          },
+          fontFamily: {
+            bangla: ['Noto Serif Bengali', 'serif'],
+            cinzel: ['Cinzel Decorative', 'serif'],
+            cormorant: ['Cormorant Garamond', 'serif'],
+          },
+          animation: {
+            'float': 'float 6s ease-in-out infinite',
+            'float-slow': 'float 9s ease-in-out infinite',
+            'glow-pulse': 'glowPulse 3s ease-in-out infinite',
+            'twinkle': 'twinkle 2s ease-in-out infinite',
+            'sway': 'sway 4s ease-in-out infinite',
+            'rise': 'rise 1.2s ease-out forwards',
+            'fade-in-up': 'fadeInUp 1s ease-out forwards',
+            'spin-slow': 'spin 40s linear infinite',
+            'shimmer': 'shimmer 4s linear infinite',
+            'parallax': 'parallax 10s linear infinite',
+          },
+          keyframes: {
+            float: {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-20px)' },
+            },
+            glowPulse: {
+              '0%, 100%': { opacity: '0.7', filter: 'blur(8px)' },
+              '50%': { opacity: '1', filter: 'blur(12px)' },
+            },
+            twinkle: {
+              '0%, 100%': { opacity: '0.3', transform: 'scale(0.8)' },
+              '50%': { opacity: '1', transform: 'scale(1.2)' },
+            },
+            sway: {
+              '0%, 100%': { transform: 'rotate(-5deg) translateY(0px)' },
+              '50%': { transform: 'rotate(5deg) translateY(-8px)' },
+            },
+            rise: {
+              from: { opacity: '0', transform: 'translateY(60px)' },
+              to: { opacity: '1', transform: 'translateY(0)' },
+            },
+            fadeInUp: {
+              from: { opacity: '0', transform: 'translateY(30px)' },
+              to: { opacity: '1', transform: 'translateY(0)' },
+            },
+            shimmer: {
+              '0%': { backgroundPosition: '0% center' },
+              '100%': { backgroundPosition: '200% center' },
+            },
+            parallax: {
+              '0%': { transform: 'translateX(0px) translateY(0px)' },
+              '25%': { transform: 'translateX(10px) translateY(-10px)' },
+              '50%': { transform: 'translateX(-10px) translateY(10px)' },
+              '75%': { transform: 'translateX(10px) translateY(0px)' },
+              '100%': { transform: 'translateX(0px) translateY(0px)' },
+            },
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    :root {
+      --gold: #d4af37;
+      --gold-light: #f0c040;
+      --gold-glow: rgba(212, 175, 55, 0.4);
+      --dark-bg: #020f06;
+      --emerald-dark: #051a0b;
+    }
+
+    * {
+      scroll-behavior: smooth;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: var(--dark-bg);
+      color: #e8dcc8;
+      overflow-x: hidden;
+      cursor: default;
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: #020f06; }
+    ::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 3px; }
+
+    /* Glassmorphism */
+    .glass {
+      background: rgba(5, 26, 11, 0.6);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(212, 175, 55, 0.2);
+    }
+
+    .glass-card {
+      background: rgba(10, 46, 18, 0.4);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(212, 175, 55, 0.25);
+      transition: all 0.4s ease;
+    }
+
+    .glass-card:hover {
+      background: rgba(10, 46, 18, 0.65);
+      border-color: rgba(212, 175, 55, 0.6);
+      transform: translateY(-8px) scale(1.02);
+      box-shadow: 
+        0 20px 60px rgba(212, 175, 55, 0.15),
+        0 0 40px rgba(212, 175, 55, 0.08),
+        inset 0 0 30px rgba(212, 175, 55, 0.05);
+    }
+
+    /* Gold glow text */
+    .gold-text {
+      color: var(--gold-light);
+      text-shadow: 
+        0 0 20px rgba(240, 192, 64, 0.6),
+        0 0 40px rgba(212, 175, 55, 0.3);
+    }
+
+    .gold-text-deep {
+      background: linear-gradient(135deg, #fdeaa8, #f0c040, #d4af37, #fdeaa8);
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      animation: shimmer 4s linear infinite;
+    }
+
+    /* Geometric pattern overlay */
+    .geo-pattern {
+      background-image:
+        repeating-linear-gradient(60deg, rgba(212, 175, 55, 0.03) 0, rgba(212, 175, 55, 0.03) 1px, transparent 0, transparent 50px),
+        repeating-linear-gradient(120deg, rgba(212, 175, 55, 0.03) 0, rgba(212, 175, 55, 0.03) 1px, transparent 0, transparent 50px);
+      background-size: 100px 100px;
+    }
+
+    /* Star field */
+    .star-field {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .star {
+      position: absolute;
+      background: white;
+      border-radius: 50%;
+      animation: twinkle var(--dur, 2s) ease-in-out infinite;
+      animation-delay: var(--delay, 0s);
+    }
+
+    /* 3D Crescent Moon */
+    .crescent-3d {
+      position: relative;
+      width: 200px;
+      height: 200px;
+      transform-style: preserve-3d;
+      animation: float-slow 8s ease-in-out infinite, spin-slow 60s linear infinite;
+    }
+
+    .crescent-3d::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      background: radial-gradient(circle at 60% 40%, #f0c040, #d4af37, #b8960c);
+      box-shadow: 
+        0 0 60px rgba(240, 192, 64, 0.8),
+        0 0 120px rgba(212, 175, 55, 0.4),
+        0 0 180px rgba(212, 175, 55, 0.2),
+        inset 0 0 30px rgba(212, 175, 55, 0.3);
+      transform: translateZ(20px);
+    }
+
+    .crescent-3d::after {
+      content: '';
+      position: absolute;
+      top: -15px;
+      left: 25px;
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      background: var(--dark-bg);
+      box-shadow: inset 0 0 40px rgba(212, 175, 55, 0.2);
+      transform: translateZ(-10px);
+    }
+
+    /* Lantern */
+    .lantern {
+      position: relative;
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      animation: sway 4s ease-in-out infinite;
+      transform-origin: top center;
+      filter: drop-shadow(0 0 20px rgba(212, 175, 55, 0.5));
+    }
+
+    .lantern-body {
+      width: 32px;
+      height: 50px;
+      background: linear-gradient(135deg, rgba(212, 175, 55, 0.9), rgba(184, 150, 12, 0.8));
+      border-radius: 4px 4px 10px 10px;
+      position: relative;
+      overflow: hidden;
+      border: 1px solid rgba(240, 192, 64, 0.6);
+    }
+
+    .lantern-glow {
+      position: absolute;
+      inset: 5px;
+      background: rgba(255, 200, 50, 0.6);
+      border-radius: 3px;
+      animation: glowPulse 2s ease-in-out infinite;
+    }
+
+    /* Floating clouds */
+    .cloud {
+      position: absolute;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 50px;
+      filter: blur(10px);
+      animation: float 15s ease-in-out infinite;
+    }
+
+    /* Mosque silhouette */
+    .mosque-svg {
+      filter: drop-shadow(0 -10px 30px rgba(212, 175, 55, 0.3));
+      transform: translateZ(-50px);
+    }
+
+    /* Section divider */
+    .divider {
+      width: 100%;
+      height: 1px;
+      background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(212, 175, 55, 0.4),
+        rgba(212, 175, 55, 0.7),
+        rgba(212, 175, 55, 0.4),
+        transparent
+      );
+      margin: 2rem 0;
+    }
+
+    /* Particle canvas */
+    #particleCanvas {
+      position: fixed;
+      top: 0;
+      left: 0;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.5;
+    }
+
+    /* Section entrance animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Arabic calligraphy decorative text */
+    .arabic-deco {
+      font-size: 3rem;
+      color: rgba(212, 175, 55, 0.15);
+      position: absolute;
+      pointer-events: none;
+      font-family: 'Noto Serif Bengali', serif;
+      user-select: none;
+    }
+
+    /* Gradient button */
+    .btn-gold {
+      background: linear-gradient(135deg, #d4af37, #f0c040, #d4af37);
+      background-size: 200% auto;
+      color: #020f06;
+      font-weight: 700;
+      transition: all 0.4s ease;
+      border-radius: 50px;
+      padding: 0.75rem 2rem;
+      letter-spacing: 0.05em;
+      animation: shimmer 3s linear infinite;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn-gold::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+      transform: translateX(-100%);
+      transition: transform 0.6s ease;
+    }
+
+    .btn-gold:hover::before {
+      transform: translateX(100%);
+    }
+
+    .btn-gold:hover {
+      box-shadow: 0 0 40px rgba(212, 175, 55, 0.6);
+      transform: translateY(-3px) scale(1.05);
+    }
+
+    /* Nav scroll effect */
+    .nav-scrolled {
+      background: rgba(2, 15, 6, 0.95) !important;
+      backdrop-filter: blur(20px);
+      box-shadow: 0 2px 40px rgba(0, 0, 0, 0.5);
+    }
+
+    /* Gallery image hover */
+    .gallery-item {
+      position: relative;
+      overflow: hidden;
+      border-radius: 20px;
+      border: 1px solid rgba(212, 175, 55, 0.2);
+      cursor: pointer;
+      transition: all 0.5s ease;
+      transform-style: preserve-3d;
+    }
+
+    .gallery-item:hover {
+      border-color: rgba(212, 175, 55, 0.7);
+      box-shadow: 
+        0 0 60px rgba(212, 175, 55, 0.2),
+        0 0 100px rgba(212, 175, 55, 0.1);
+      transform: translateY(-10px) scale(1.03) rotateX(5deg);
+    }
+
+    .gallery-item .overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(2, 15, 6, 0.95) 0%, rgba(2, 15, 6, 0.3) 60%, transparent 100%);
+      opacity: 0;
+      transition: opacity 0.5s ease;
+    }
+
+    .gallery-item:hover .overlay { opacity: 1; }
+
+    /* Wish card */
+    .wish-card {
+      background: linear-gradient(135deg, rgba(10, 46, 18, 0.5), rgba(5, 26, 11, 0.7));
+      border: 1px solid rgba(212, 175, 55, 0.2);
+      border-radius: 24px;
+      padding: 2.5rem;
+      transition: all 0.5s ease;
+      position: relative;
+      overflow: hidden;
+      transform-style: preserve-3d;
+    }
+
+    .wish-card::before {
+      content: '"';
+      position: absolute;
+      top: -15px;
+      left: 20px;
+      font-size: 10rem;
+      color: rgba(212, 175, 55, 0.08);
+      font-family: 'Cinzel Decorative', serif;
+      line-height: 1;
+      pointer-events: none;
+    }
+
+    .wish-card:hover {
+      border-color: rgba(212, 175, 55, 0.5);
+      box-shadow: 
+        0 20px 80px rgba(212, 175, 55, 0.15),
+        inset 0 0 40px rgba(212, 175, 55, 0.05);
+      transform: translateY(-10px) rotateY(5deg);
+    }
+
+    /* Countdown */
+    .countdown-box {
+      background: rgba(10, 46, 18, 0.4);
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      border-radius: 20px;
+      padding: 1.5rem 2rem;
+      min-width: 120px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      transform-style: preserve-3d;
+      transition: all 0.4s ease;
+    }
+
+    .countdown-box:hover {
+      transform: translateY(-8px) scale(1.05);
+      box-shadow: 0 10px 40px rgba(212, 175, 55, 0.2);
+    }
+
+    .countdown-box::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+
+    /* Prayer time card */
+    .prayer-card {
+      background: rgba(10, 46, 18, 0.3);
+      border: 1px solid rgba(212, 175, 55, 0.2);
+      border-radius: 20px;
+      padding: 1.5rem;
+      transition: all 0.4s ease;
+      transform-style: preserve-3d;
+    }
+
+    .prayer-card:hover {
+      background: rgba(10, 46, 18, 0.6);
+      border-color: rgba(212, 175, 55, 0.5);
+      transform: translateY(-8px) rotateX(5deg);
+      box-shadow: 0 10px 40px rgba(212, 175, 55, 0.15);
+    }
+
+    /* Family celebration section */
+    .family-section {
+      background: linear-gradient(135deg, rgba(5, 26, 11, 0.8), rgba(10, 46, 18, 0.5));
+      border: 1px solid rgba(212, 175, 55, 0.2);
+      border-radius: 30px;
+      padding: 4rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .family-section::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 30% 70%, rgba(212, 175, 55, 0.05) 0%, transparent 50%);
+      pointer-events: none;
+    }
+
+    /* Footer */
+    .footer-glow {
+      background: linear-gradient(135deg, rgba(2, 15, 6, 0.9), rgba(5, 26, 11, 0.8));
+      border-top: 1px solid rgba(212, 175, 55, 0.2);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .footer-glow::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 100px;
+      background: linear-gradient(to top, rgba(212, 175, 55, 0.1), transparent);
+      pointer-events: none;
+    }
+
+    /* Cursor glow effect */
+    .cursor-glow {
+      position: fixed;
+      pointer-events: none;
+      z-index: 9999;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(212, 175, 55, 0.3) 0%, transparent 70%);
+      transition: transform 0.1s ease-out, opacity 0.1s ease-out;
+      transform: translate(-50%, -50%);
+    }
+
+    /* Responsive text clamps */
+    .hero-title { font-size: clamp(3.5rem, 12vw, 10rem); line-height: 1.1; }
+    .hero-sub { font-size: clamp(1.1rem, 3vw, 1.8rem); }
+    .section-heading { font-size: clamp(1.8rem, 5vw, 3.5rem); }
+
+    @media (max-width: 768px) {
+      .crescent-3d { width: 150px; height: 150px; }
+      .crescent-3d::after { width: 130px; height: 130px; top: -10px; left: 20px; }
+      .lantern { transform: scale(0.8); }
+      .family-section { padding: 2rem; }
+    }
+  </style>
+</head>
+
+<body class="geo-pattern">
+  <!-- Cursor Glow Effect -->
+  <div class="cursor-glow w-20 h-20 opacity-0"></div>
+
+  <!-- Particle Canvas -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- Star Field -->
+  <div class="star-field" id="starField"></div>
+
+  <!-- Floating Clouds -->
+  <div id="cloudContainer"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500 py-4 px-6 md:px-12">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full bg-gradient-to-br from-gold-400 to-gold-600 flex items-center justify-center text-emerald-950 font-cinzel font-black text-sm">ع</div>
+        <span class="font-cinzel text-gold-400 text-sm tracking-widest hidden sm:block">EID MUBARAK</span>
+      </div>
+      <!-- Desktop Nav -->
+      <ul class="hidden md:flex items-center gap-8">
+        <li><a href="#home" class="navbar-link text-xs font-cinzel tracking-widest text-gold-300/70 hover:text-gold-400 transition-all duration-300 relative group">
+          <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-gold-400 transition-all duration-300 group-hover:w-full"></span>
+          HOME
+        </a></li>
+        <li><a href="#wishes" class="navbar-link text-xs font-cinzel tracking-widest text-gold-300/70 hover:text-gold-400 transition-all duration-300 relative group">
+          <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-gold-400 transition-all duration-300 group-hover:w-full"></span>
+          WISHES
+        </a></li>
+        <li><a href="#gallery" class="navbar-link text-xs font-cinzel tracking-widest text-gold-300/70 hover:text-gold-400 transition-all duration-300 relative group">
+          <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-gold-400 transition-all duration-300 group-hover:w-full"></span>
+          GALLERY
+        </a></li>
+        <li><a href="#prayer" class="navbar-link text-xs font-cinzel tracking-widest text-gold-300/70 hover:text-gold-400 transition-all duration-300 relative group">
+          <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-gold-400 transition-all duration-300 group-hover:w-full"></span>
+          PRAYER TIME
+        </a></li>
+        <li><a href="#countdown" class="navbar-link text-xs font-cinzel tracking-widest text-gold-300/70 hover:text-gold-400 transition-all duration-300 relative group">
+          <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-gold-400 transition-all duration-300 group-hover:w-full"></span>
+          COUNTDOWN
+        </a></li>
+        <li><a href="#family" class="navbar-link text-xs font-cinzel tracking-widest text-gold-300/70 hover:text-gold-400 transition-all duration-300 relative group">
+          <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-gold-400 transition-all duration-300 group-hover:w-full"></span>
+          CELEBRATION
+        </a></li>
+        <li><a href="#contact" class="navbar-link text-xs font-cinzel tracking-widest text-gold-300/70 hover:text-gold-400 transition-all duration-300 relative group">
+          <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-gold-400 transition-all duration-300 group-hover:w-full"></span>
+          CONTACT
+        </a></li>
+      </ul>
+      <!-- Mobile Menu -->
+      <button id="menuBtn" class="md:hidden text-gold-400 focus:outline-none">
+        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+          <path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+    <!-- Mobile Dropdown -->
+    <div id="mobileMenu" class="hidden md:hidden glass mt-3 mx-4 rounded-2xl py-4 px-6">
+      <ul class="flex flex-col gap-4">
+        <li><a href="#home" class="navbar-link block text-xs font-cinzel tracking-widest" onclick="closeMobile()">HOME</a></li>
+        <li><a href="#wishes" class="navbar-link block text-xs font-cinzel tracking-widest" onclick="closeMobile()">WISHES</a></li>
+        <li><a href="#gallery" class="navbar-link block text-xs font-cinzel tracking-widest" onclick="closeMobile()">GALLERY</a></li>
+        <li><a href="#prayer" class="navbar-link block text-xs font-cinzel tracking-widest" onclick="closeMobile()">PRAYER TIME</a></li>
+        <li><a href="#countdown" class="navbar-link block text-xs font-cinzel tracking-widest" onclick="closeMobile()">COUNTDOWN</a></li>
+        <li><a href="#family" class="navbar-link block text-xs font-cinzel tracking-widest" onclick="closeMobile()">CELEBRATION</a></li>
+        <li><a href="#contact" class="navbar-link block text-xs font-cinzel tracking-widest" onclick="closeMobile()">CONTACT</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="home" class="relative min-h-screen flex flex-col items-center justify-center overflow-hidden pt-20">
+    <!-- Radial glow background -->
+    <div class="absolute inset-0 pointer-events-none">
+      <div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-[800px] h-[800px] rounded-full bg-emerald-700/10 blur-[120px]"></div>
+      <div class="absolute top-1/3 left-1/2 -translate-x-1/2 w-[600px] h-[600px] rounded-full bg-gold-500/5 blur-[100px]"></div>
+    </div>
+
+    <!-- 3D Crescent Moon -->
+    <div class="absolute top-1/4 left-1/2 -translate-x-1/2 z-10">
+      <div class="crescent-3d"></div>
+    </div>
+
+    <!-- Floating Lanterns -->
+    <div class="absolute top-32 left-12 lantern opacity-80" style="animation-delay: 0s;">
+      <div class="w-1 h-10 bg-gold-500/60 mx-auto"></div>
+      <div class="lantern-body"><div class="lantern-glow"></div></div>
+      <div class="w-5 h-1 bg-gold-600/60 rounded"></div>
+      <div class="w-1 h-4 bg-gold-500/60 mx-auto"></div>
+    </div>
+    <div class="absolute top-24 left-48 lantern opacity-60" style="animation-delay: 1.5s; transform: scale(0.8);">
+      <div class="w-1 h-8 bg-gold-500/60 mx-auto"></div>
+      <div class="lantern-body"><div class="lantern-glow"></div></div>
+      <div class="w-5 h-1 bg-gold-600/60 rounded"></div>
+      <div class="w-1 h-3 bg-gold-500/60 mx-auto"></div>
+    </div>
+    <div class="absolute top-40 right-12 lantern opacity-80" style="animation-delay: 0.8s;">
+      <div class="w-1 h-10 bg-gold-500/60 mx-auto"></div>
+      <div class="lantern-body"><div class="lantern-glow"></div></div>
+      <div class="w-5 h-1 bg-gold-600/60 rounded"></div>
+      <div class="w-1 h-4 bg-gold-500/60 mx-auto"></div>
+    </div>
+    <div class="absolute top-20 right-48 lantern opacity-50" style="animation-delay: 2.2s; transform: scale(0.7);">
+      <div class="w-1 h-8 bg-gold-500/60 mx-auto"></div>
+      <div class="lantern-body"><div class="lantern-glow"></div></div>
+      <div class="w-5 h-1 bg-gold-600/60 rounded"></div>
+      <div class="w-1 h-3 bg-gold-500/60 mx-auto"></div>
+    </div>
+
+    <!-- Mosque Silhouette -->
+    <div class="absolute bottom-0 left-0 right-0 pointer-events-none z-0">
+      <svg viewBox="0 0 1440 300" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMax meet" class="w-full h-auto mosque-svg">
+        <defs>
+          <linearGradient id="mosqueGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#0f4520" stop-opacity="0.9" />
+            <stop offset="100%" stop-color="#020f06" stop-opacity="1" />
+          </linearGradient>
+        </defs>
+        <!-- Main mosque body -->
+        <rect x="560" y="120" width="320" height="140" fill="url(#mosqueGrad)" />
+        <!-- Main dome -->
+        <ellipse cx="720" cy="120" rx="80" ry="60" fill="url(#mosqueGrad)" />
+        <!-- Center spire -->
+        <rect x="716" y="60" width="8" height="40" fill="#d4af37" opacity="0.8" />
+        <polygon points="720,40 714,65 726,65" fill="#d4af37" opacity="0.9" />
+        <!-- Side domes -->
+        <ellipse cx="600" cy="160" rx="45" ry="35" fill="url(#mosqueGrad)" />
+        <ellipse cx="840" cy="160" rx="45" ry="35" fill="url(#mosqueGrad)" />
+        <!-- Side spires -->
+        <rect x="597" y="125" width="6" height="25" fill="#d4af37" opacity="0.6" />
+        <polygon points="600,112 596,128 604,128" fill="#d4af37" opacity="0.7" />
+        <rect x="837" y="125" width="6" height="25" fill="#d4af37" opacity="0.6" />
+        <polygon points="840,112 836,128 844,128" fill="#d4af37" opacity="0.7" />
+        <!-- Minarets -->
+        <rect x="500" y="80" width="22" height="180" fill="url(#mosqueGrad)" />
+        <ellipse cx="511" cy="80" rx="11" ry="20" fill="url(#mosqueGrad)" />
+        <rect x="508" y="60" width="6" height="25" fill="#d4af37" opacity="0.7" />
+        <polygon points="511,45 507,63 515,63" fill="#d4af37" opacity="0.8" />
+        <!-- Right minaret -->
+        <rect x="918" y="80" width="22" height="180" fill="url(#mosqueGrad)" />
+        <ellipse cx="929" cy="80" rx="11" ry="20" fill="url(#mosqueGrad)" />
+        <rect x="926" y="60" width="6" height="25" fill="#d4af37" opacity="0.7" />
+        <polygon points="929,45 925,63 933,63" fill="#d4af37" opacity="0.8" />
+        <!-- Arched windows -->
+        <path d="M640 180 Q640 160 660 160 Q680 160 680 180 L680 220 L640 220 Z" fill="rgba(212,175,55,0.1)" stroke="rgba(212,175,55,0.3)" stroke-width="0.5" />
+        <path d="M710 175 Q710 152 730 152 Q750 152 750 175 L750 220 L710 220 Z" fill="rgba(212,175,55,0.15)" stroke="rgba(212,175,55,0.35)" stroke-width="0.5" />
+        <path d="M760 180 Q760 160 780 160 Q800 160 800 180 L800 220 L760 220 Z" fill="rgba(212,175,55,0.1)" stroke="rgba(212,175,55,0.3)" stroke-width="0.5" />
+        <!-- Gate -->
+        <path d="M696 260 Q696 230 720 230 Q744 230 744 260" fill="none" stroke="rgba(212,175,55,0.4)" stroke-width="1" />
+        <rect x="696" y="240" width="48" height="20" fill="rgba(2,15,6,0.9)" />
+        <!-- Ground fill -->
+        <rect x="0" y="245" width="1440" height="15" fill="#020f06" />
+        <!-- Distant buildings left -->
+        <rect x="200" y="180" width="40" height="80" fill="#051a0b" opacity="0.8" />
+        <rect x="260" y="195" width="30" height="65" fill="#051a0b" opacity="0.7" />
+        <rect x="310" y="170" width="35" height="90" fill="#051a0b" opacity="0.6" />
+        <!-- Distant buildings right -->
+        <rect x="1100" y="185" width="40" height="75" fill="#051a0b" opacity="0.8" />
+        <rect x="1155" y="170" width="30" height="90" fill="#051a0b" opacity="0.7" />
+        <rect x="1200" y="190" width="35" height="70" fill="#051a0b" opacity="0.6" />
+        <!-- Gold reflection line on ground -->
+        <line x1="0" y1="245" x2="1440" y2="245" stroke="rgba(212,175,55,0.2)" stroke-width="1" />
+      </svg>
+    </div>
+
+    <!-- Hero Content -->
+    <div class="relative z-20 text-center px-4 max-w-5xl mx-auto" style="animation: rise 1.4s ease-out forwards;">
+      <!-- Arabic decorative -->
+      <p class="font-bangla text-gold-500/40 text-2xl md:text-4xl mb-4 tracking-widest" style="direction: rtl;">
+        بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ
+      </p>
+
+      <!-- Main Bangla Title -->
+      <h1 class="font-bangla font-black gold-text-deep hero-title mb-4 leading-none tracking-tight">
+        ঈদ মোবারক
+      </h1>
+
+      <!-- English subtitle -->
+      <h2 class="font-cinzel text-gold-300/80 text-lg md:text-2xl tracking-[0.3em] mb-6 uppercase">
+        Eid Mubarak 2026
+      </h2>
+
+      <div class="divider max-w-xs mx-auto mb-6"></div>
+
+      <!-- Bangla blessing -->
+      <p class="font-bangla text-gold-200/70 hero-sub max-w-2xl mx-auto leading-relaxed mb-4">
+        আপনার জীবন সুখে ও শান্তিতে ভরে উঠুক
+      </p>
+      <p class="font-cormorant italic text-gold-300/60 text-lg md:text-xl tracking-wide mb-10">
+        May your life be filled with joy and eternal peace
+      </p>
+
+      <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+        <button class="btn-gold font-cinzel text-xs tracking-widest" onclick="document.getElementById('wishes').scrollIntoView({behavior:'smooth'})">
+          শুভেচ্ছা পাঠান · Send Wishes
+        </button>
+        <button onclick="document.getElementById('gallery').scrollIntoView({behavior:'smooth'})"
+          class="border border-gold-500/40 text-gold-300 rounded-full px-8 py-3 font-cinzel text-xs tracking-widest hover:bg-gold-500/10 hover:border-gold-400 transition-all duration-300">
+          Explore Gallery ↓
+        </button>
+      </div>
+    </div>
+
+    <!-- Bottom gradient fade -->
+    <div class="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-dark-bg to-transparent pointer-events-none"></div>
+  </section>
+
+  <!-- ===== EID WISHES SECTION ===== -->
+  <section id="wishes" class="relative py-20 px-6 md:px-12">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-16 reveal">
+        <h2 class="font-bangla gold-text-deep section-heading mb-4">শুভেচ্ছা</h2>
+        <p class="font-cinzel text-gold-300/70 text-sm tracking-[0.2em] uppercase">EID WISHES</p>
+        <div class="divider max-w-xs mx-auto mt-4"></div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Wish Card 1 -->
+        <div class="wish-card reveal" style="animation-delay: 0.2s;">
+          <div class="absolute top-4 right-4 w-8 h-8 rounded-full bg-gold-500/20 flex items-center justify-center text-gold-400 font-cinzel text-xs">01</div>
+          <h3 class="font-bangla text-gold-400 text-2xl mb-4">ঈদুল ফিতর</h3>
+          <p class="font-cormorant text-gold-200/80 text-sm leading-relaxed mb-6">
+            May the divine blessings of Allah bring you hope, faith, and joy on Eid al-Fitr and forever. 
+            <span class="gold-text-deep">Eid Mubarak!</span>
+          </p>
+          <button class="btn-gold font-cinzel text-xs tracking-widest px-6 py-2">Send Wish</button>
+        </div>
+
+        <!-- Wish Card 2 -->
+        <div class="wish-card reveal" style="animation-delay: 0.4s;">
+          <div class="absolute top-4 right-4 w-8 h-8 rounded-full bg-gold-500/20 flex items-center justify-center text-gold-400 font-cinzel text-xs">02</div>
+          <h3 class="font-bangla text-gold-400 text-2xl mb-4">শুভ ঈদ</h3>
+          <p class="font-cormorant text-gold-200/80 text-sm leading-relaxed mb-6">
+            Wishing you and your family a blessed Eid filled with love, laughter, and endless happiness. 
+            <span class="gold-text-deep">ঈদ মোবারক</span>
+          </p>
+          <button class="btn-gold font-cinzel text-xs tracking-widest px-6 py-2">Send Wish</button>
+        </div>
+
+        <!-- Wish Card 3 -->
+        <div class="wish-card reveal" style="animation-delay: 0.6s;">
+          <div class="absolute top-4 right-4 w-8 h-8 rounded-full bg-gold-500/20 flex items-center justify-center text-gold-400 font-cinzel text-xs">03</div>
+          <h3 class="font-bangla text-gold-400 text-2xl mb-4">বরকতময় ঈদ</h3>
+          <p class="font-cormorant text-gold-200/80 text-sm leading-relaxed mb-6">
+            May the magic of Eid bring lots of happiness in your life and may you celebrate it with all your close friends and family. 
+            <span class="gold-text-deep">Eid Kareem!</span>
+          </p>
+          <button class="btn-gold font-cinzel text-xs tracking-widest px-6 py-2">Send Wish</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ISLAMIC GALLERY SECTION ===== -->
+  <section id="gallery" class="relative py-20 px-6 md:px-12">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-16 reveal">
+        <h2 class="font-bangla gold-text-deep section-heading mb-4">ইসলামিক গ্যালারি</h2>
+        <p class="font-cinzel text-gold-300/70 text-sm tracking-[0.2em] uppercase">ISLAMIC GALLERY</p>
+        <div class="divider max-w-xs mx-auto mt-4"></div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Gallery Item 1 -->
+        <div class="gallery-item reveal" style="animation-delay: 0.2s;">
+          <div class="overlay flex flex-col justify-end p-6">
+            <h3 class="font-bangla text-gold-400 text-xl mb-2">মসজিদ</h3>
+            <p class="font-cormorant text-gold-200/80 text-sm">The Grand Mosque of Dhaka</p>
+          </div>
+          <div class="h-64 bg-gradient-to-br from-emerald-800/50 to-emerald-900/30 flex items-center justify-center">
+            <svg viewBox="0 0 200 150" class="w-48 h-36 opacity-50" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="20" y="60" width="160" height="80" fill="rgba(212,175,55,0.2)" stroke="rgba(212,175,55,0.4)" stroke-width="0.5" />
+              <ellipse cx="100" cy="60" rx="40" ry="30" fill="rgba(212,175,55,0.15)" stroke="rgba(212,175,55,0.3)" stroke-width="0.5" />
+              <rect x="98" y="30" width="4" height="20" fill="#d4af37" opacity="0.8" />
+              <polygon points="100,20 98,35 102,35" fill="#d4af37" opacity="0.9" />
+              <rect x="40" y="100" width="120" height="40" fill="rgba(212,175,55,0.1)" stroke="rgba(212,175,55,0.2)" stroke-width="0.5" />
+            </svg>
+          </div>
+        </div>
+
+        <!-- Gallery Item 2 -->
+        <div class="gallery-item reveal" style="animation-delay: 0.4s;">
+          <div class="overlay flex flex-col justify-end p-6">
+            <h3 class="font-bangla text-gold-400 text-xl mb-2">তাজমহল</h3>
+            <p class="font-cormorant text-gold-200/80 text-sm">Symbol of Islamic Architecture</p>
+          </div>
+          <div class="h-64 bg-gradient-to-br from-emerald-700/50 to-emerald-900/30 flex items-center justify-center">
+            <svg viewBox="0 0 200 150" class="w-48 h-36 opacity-50" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="50" y="80" width="100" height="60" fill="rgba(212,175,55,0.2)" stroke="rgba(212,175,55,0.4)" stroke-width="0.5" />
+              <ellipse cx="100" cy="80" rx="30" ry="20" fill="rgba(212,175,55,0.15)" stroke="rgba(212,175,55,0.3)" stroke-width="0.5" />
+              <rect x="98" y="60" width="4" height="15" fill="#d4af37" opacity="0.8" />
+              <polygon points="100,50 98,62 102,62" fill="#d4af37" opacity="0.9" />
+              <path d="M70 120 Q100 100 130 120" fill="none" stroke="rgba(212,175,55,0.3)" stroke-width="0.5" />
+            </svg>
+          </div>
+        </div>
+
+        <!-- Gallery Item 3 -->
+        <div class="gallery-item reveal" style="animation-delay: 0.6s;">
+          <div class="overlay flex flex-col justify-end p-6">
+            <h3 class="font-bangla text-gold-400 text-xl mb-2">কাবা শরিফ</h3>
+            <p class="font-cormorant text-gold-200/80 text-sm">The Holiest Site in Islam</p>
+          </div>
+          <div class="h-64 bg-gradient-to-br from-emerald-600/50 to-emerald-900/30 flex items-center justify-center">
+            <svg viewBox="0 0 200 150" class="w-48 h-36 opacity-50" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="60" y="60" width="80" height="80" fill="rgba(212,175,55,0.2)" stroke="rgba(212,175,55,0.4)" stroke-width="0.5" />
+              <rect x="70" y="70" width="60" height="60" fill="rgba(212,175,55,0.1)" stroke="rgba(212,175,55,0.2)" stroke-width="0.5" />
+              <circle cx="100" cy="100" r="5" fill="#d4af37" opacity="0.8" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRAYER TIME SECTION ===== -->
+  <section id="prayer" class="relative py-20 px-6 md:px-12">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-16 reveal">
+        <h2 class="font-bangla gold-text-deep section-heading mb-4">নামাজের সময়সূচী</h2>
+        <p class="font-cinzel text-gold-300/70 text-sm tracking-[0.2em] uppercase">PRAYER TIMES</p>
+        <div class="divider max-w-xs mx-auto mt-4"></div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
+        <!-- Fajr -->
+        <div class="prayer-card reveal" style="animation-delay: 0.2s;">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-full bg-gold-500/20 flex items-center justify-center">
+              <svg width="20" height="20" fill="#d4af37" viewBox="0 0 24 24">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.94-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/>
+              </svg>
+            </div>
+            <h3 class="font-cinzel text-gold-400 text-lg tracking-wider">FAJR</h3>
+          </div>
+          <p class="font-bangla text-gold-200/80 text-2xl mb-2">ফজর</p>
+          <p class="font-cormorant text-gold-300/60 text-sm">4:30 AM</p>
+        </div>
+
+        <!-- Dhuhr -->
+        <div class="prayer-card reveal" style="animation-delay: 0.4s;">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-full bg-gold-500/20 flex items-center justify-center">
+              <svg width="20" height="20" fill="#d4af37" viewBox="0 0 24 24">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+              </svg>
+            </div>
+            <h3 class="font-cinzel text-gold-400 text-lg tracking-wider">DHUHR</h3>
+          </div>
+          <p class="font-bangla text-gold-200/80 text-2xl mb-2">জোহর</p>
+          <p class="font-cormorant text-gold-300/60 text-sm">12:00 PM</p>
+        </div>
+
+        <!-- Asr -->
+        <div class="prayer-card reveal" style="animation-delay: 0.6s;">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-full bg-gold-500/20 flex items-center justify-center">
+              <svg width="20" height="20" fill="#d4af37" viewBox="0 0 24 24">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z"/>
+              </svg>
+            </div>
+            <h3 class="font-cinzel text-gold-400 text-lg tracking-wider">ASR</h3>
+          </div>
+          <p class="font-bangla text-gold-200/80 text-2xl mb-2">আসর</p>
+          <p class="font-cormorant text-gold-300/60 text-sm">3:30 PM</p>
+        </div>
+
+        <!-- Maghrib -->
+        <div class="prayer-card reveal" style="animation-delay: 0.8s;">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-full bg-gold-500/20 flex items-center justify-center">
+              <svg width="20" height="20" fill="#d4af37" viewBox="0 0 24 24">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm5 11h-4v4h-2v-4H7v-2h4V7h2v4h4v2z"/>
+              </svg>
+            </div>
+            <h3 class="font-cinzel text-gold-400 text-lg tracking-wider">MAGHRIB</h3>
+          </div>
+          <p class="font-bangla text-gold-200/80 text-2xl mb-2">মাগরিব</p>
+          <p class="font-cormorant text-gold-300/60 text-sm">6:15 PM</p>
+        </div>
+
+        <!-- Isha -->
+        <div class="prayer-card reveal" style="animation-delay: 1s;">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-full bg-gold-500/20 flex items-center justify-center">
+              <svg width="20" height="20" fill="#d4af37" viewBox="0 0 24 24">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z"/>
+              </svg>
+            </div>
+            <h3 class="font-cinzel text-gold-400 text-lg tracking-wider">ISHA</h3>
+          </div>
+          <p class="font-bangla text-gold-200/80 text-2xl mb-2">এশা</p>
+          <p class="font-cormorant text-gold-300/60 text-sm">7:45 PM</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== COUNTDOWN SECTION ===== -->
+  <section id="countdown" class="relative py-20 px-6 md:px-12">
+    <div class="max-w-5xl mx-auto text-center">
+      <div class="mb-16 reveal">
+        <h2 class="font-bangla gold-text-deep section-heading mb-4">ঈদের কাউন্টডাউন</h2>
+        <p class="font-cinzel text-gold-300/70 text-sm tracking-[0.2em] uppercase">COUNTDOWN TO EID</p>
+        <div class="divider max-w-xs mx-auto mt-4"></div>
+      </div>
+
+      <div class="flex flex-wrap justify-center gap-6 mb-12">
+        <div class="countdown-box reveal" style="animation-delay: 0.2s;">
+          <div class="text-gold-400 text-4xl font-cinzel mb-2" id="days">00</div>
+          <div class="font-cinzel text-gold-300/70 text-xs tracking-widest uppercase">Days</div>
+        </div>
+        <div class="countdown-box reveal" style="animation-delay: 0.4s;">
+          <div class="text-gold-400 text-4xl font-cinzel mb-2" id="hours">00</div>
+          <div class="font-cinzel text-gold-300/70 text-xs tracking-widest uppercase">Hours</div>
+        </div>
+        <div class="countdown-box reveal" style="animation-delay: 0.6s;">
+          <div class="text-gold-400 text-4xl font-cinzel mb-2" id="minutes">00</div>
+          <div class="font-cinzel text-gold-300/70 text-xs tracking-widest uppercase">Minutes</div>
+        </div>
+        <div class="countdown-box reveal" style="animation-delay: 0.8s;">
+          <div class="text-gold-400 text-4xl font-cinzel mb-2" id="seconds">00</div>
+          <div class="font-cinzel text-gold-300/70 text-xs tracking-widest uppercase">Seconds</div>
+        </div>
+      </div>
+
+      <p class="font-bangla text-gold-200/70 text-xl mb-8">ঈদুল ফিতর ২০২৬ পর্যন্ত</p>
+      <p class="font-cormorant italic text-gold-300/60 text-lg">Until Eid al-Fitr 2026</p>
+    </div>
+  </section>
+
+  <!-- ===== FAMILY CELEBRATION SECTION ===== -->
+  <section id="family" class="relative py-20 px-6 md:px-12">
+    <div class="max-w-7xl mx-auto">
+      <div class="family-section reveal">
+        <div class="text-center mb-12">
+          <h2 class="font-bangla gold-text-deep section-heading mb-4">পরিবারের উদযাপন</h2>
+          <p class="font-cinzel text-gold-300/70 text-sm tracking-[0.2em] uppercase">FAMILY CELEBRATION</p>
+          <div class="divider max-w-xs mx-auto mt-4"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+          <div class="text-center md:text-left">
+            <h3 class="font-bangla text-gold-400 text-2xl mb-4">সাম্প্রদায়িক আনন্দ</h3>
+            <p class="font-cormorant text-gold-200/80 leading-relaxed">
+              Eid is a time for family, friends, and community. Share the joy, spread the love, and celebrate the blessings of Allah together.
+            </p>
+          </div>
+
+          <div class="flex justify-center">
+            <div class="relative">
+              <div class="w-48 h-48 rounded-full bg-gradient-to-br from-emerald-800/30 to-emerald-900/20 flex items-center justify-center border-2 border-gold-500/30">
+                <div class="w-32 h-32 rounded-full bg-gradient-to-br from-gold-500/20 to-gold-600/10 flex items-center justify-center">
+                  <svg viewBox="0 0 100 100" class="w-20 h-20 opacity-70" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="50" cy="50" r="40" fill="rgba(212,175,55,0.1)" stroke="rgba(212,175,55,0.3)" stroke-width="0.5" />
+                    <circle cx="50" cy="50" r="20" fill="rgba(212,175,55,0.2)" stroke="rgba(212,175,55,0.4)" stroke-width="0.5" />
+                    <circle cx="50" cy="50" r="5" fill="#d4af37" opacity="0.8" />
+                  </svg>
+                </div>
+              </div>
+              <div class="absolute -top-4 -left-4 w-12 h-12 rounded-full bg-gold-500/20 flex items-center justify-center">
+                <span class="text-gold-400 font-cinzel text-xs">2026</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="text-center md:text-right">
+            <h3 class="font-bangla text-gold-400 text-2xl mb-4">শুভেচ্ছা বিনিময়</h3>
+            <p class="font-cormorant text-gold-200/80 leading-relaxed">
+              Exchange gifts, share meals, and create memories that will last a lifetime. Eid is a celebration of faith, love, and unity.
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-12 text-center">
+          <button class="btn-gold font-cinzel text-xs tracking-widest">
+            Join the Celebration
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="contact" class="relative py-20 px-6 md:px-12 footer-glow">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-12 reveal">
+        <div class="w-16 h-16 rounded-full bg-gradient-to-br from-gold-400 to-gold-600 flex items-center justify-center text-emerald-950 font-cinzel font-black text-xl mx-auto mb-4">ع</div>
+        <h2 class="font-bangla gold-text-deep text-3xl mb-2">ঈদ মোবারক</h2>
+        <p class="font-cinzel text-gold-300/70 text-sm tracking-[0.2em] uppercase">EID MUBARAK 2026</p>
+        <div class="divider max-w-xs mx-auto mt-4"></div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+        <div class="text-center md:text-left reveal" style="animation-delay: 0.2s;">
+          <h3 class="font-cinzel text-gold-400 text-lg tracking-wider mb-4">NAVIGATE</h3>
+          <ul class="space-y-2">
+            <li><a href="#home" class="font-cormorant text-gold-200/80 hover:text-gold-400 transition-colors duration-300">Home</a></li>
+            <li><a href="#wishes" class="font-cormorant text-gold-200/80 hover:text-gold-400 transition-colors duration-300">Wishes</a></li>
+            <li><a href="#gallery" class="font-cormorant text-gold-200/80 hover:text-gold-400 transition-colors duration-300">Gallery</a></li>
+            <li><a href="#prayer" class="font-cormorant text-gold-200/80 hover:text-gold-400 transition-colors duration-300">Prayer Time</a></li>
+          </ul>
+        </div>
+
+        <div class="text-center md:text-left reveal" style="animation-delay: 0.4s;">
+          <h3 class="font-cinzel text-gold-400 text-lg tracking-wider mb-4">CONNECT</h3>
+          <ul class="space-y-2">
+            <li><a href="#" class="font-cormorant text-gold-200/80 hover:text-gold-400 transition-colors duration-300">Instagram</a></li>
+            <li><a href="#" class="font-cormorant text-gold-200/80 hover:text-gold-400 transition-colors duration-300">Facebook</a></li>
+            <li><a href="#" class="font-cormorant text-gold-200/80 hover:text-gold-400 transition-colors duration-300">Twitter</a></li>
+            <li><a href="#" class="font-cormorant text-gold-200/80 hover:text-gold-400 transition-colors duration-300">WhatsApp</a></li>
+          </ul>
+        </div>
+
+        <div class="text-center md:text-left reveal" style="animation-delay: 0.6s;">
+          <h3 class="font-cinzel text-gold-400 text-lg tracking-wider mb-4">LEGAL</h3>
+          <ul class="space-y-2">
+            <li><a href="#" class="font-cormorant text-gold-200/80 hover:text-gold-400 transition-colors duration-300">Privacy Policy</a></li>
+            <li><a href="#" class="font-cormorant text-gold-200/80 hover:text-gold-400 transition-colors duration-300">Terms of Service</a></li>
+            <li><a href="#" class="font-cormorant text-gold-200/80 hover:text-gold-400 transition-colors duration-300">Cookie Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="text-center reveal" style="animation-delay: 0.8s;">
+        <p class="font-cormorant text-gold-200/60 text-sm">
+          © 2026 Eid Mubarak. All rights reserved. Made with ❤️ for the Ummah.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ===== PARTICLE CANVAS =====
+    const canvas = document.getElementById('particleCanvas');
+    const ctx = canvas.getContext('2d');
+    
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+    
+    const particles = [];
+    const particleCount = 100;
+    
+    class Particle {
+      constructor() {
+        this.x = Math.random() * canvas.width;
+        this.y = Math.random() * canvas.height;
+        this.size = Math.random() * 2 + 1;
+        this.speedX = Math.random() * 0.5 - 0.25;
+        this.speedY = Math.random() * 0.5 - 0.25;
+        this.opacity = Math.random() * 0.5 + 0.2;
+        this.color = `rgba(212, 175, 55, ${this.opacity})`;
+      }
+      
+      update() {
+        this.x += this.speedX;
+        this.y += this.speedY;
+        
+        if (this.x < 0 || this.x > canvas.width) this.speedX *= -1;
+        if (this.y < 0 || this.y > canvas.height) this.speedY *= -1;
+      }
+      
+      draw() {
+        ctx.fillStyle = this.color;
+        ctx.beginPath();
+        ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+    
+    for (let i = 0; i < particleCount; i++) {
+      particles.push(new Particle());
+    }
+    
+    function animateParticles() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      
+      particles.forEach(particle => {
+        particle.update();
+        particle.draw();
+      });
+      
+      requestAnimationFrame(animateParticles);
+    }
+    
+    animateParticles();
+    
+    window.addEventListener('resize', () => {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    });
+
+    // ===== STAR FIELD =====
+    const starField = document.getElementById('starField');
+    
+    for (let i = 0; i < 150; i++) {
+      const star = document.createElement('div');
+      star.classList.add('star');
+      star.style.width = `${Math.random() * 2 + 1}px`;
+      star.style.height = star.style.width;
+      star.style.left = `${Math.random() * 100}%`;
+      star.style.top = `${Math.random() * 100}%`;
+      star.style.setProperty('--dur', `${Math.random() * 3 + 2}s`);
+      star.style.setProperty('--delay', `${Math.random() * 5}s`);
+      starField.appendChild(star);
+    }
+
+    // ===== FLOATING CLOUDS =====
+    const cloudContainer = document.getElementById('cloudContainer');
+    
+    for (let i = 0; i < 5; i++) {
+      const cloud = document.createElement('div');
+      cloud.classList.add('cloud');
+      cloud.style.width = `${Math.random() * 200 + 100}px`;
+      cloud.style.height = `${Math.random() * 50 + 30}px`;
+      cloud.style.left = `${Math.random() * 100}%`;
+      cloud.style.top = `${Math.random() * 60 + 20}%`;
+      cloud.style.animationDuration = `${Math.random() * 20 + 15}s`;
+      cloud.style.animationDelay = `${Math.random() * 10}s`;
+      cloudContainer.appendChild(cloud);
+    }
+
+    // ===== COUNTDOWN TIMER =====
+    function updateCountdown() {
+      const eidDate = new Date('2026-03-30T00:00:00').getTime();
+      const now = new Date().getTime();
+      const distance = eidDate - now;
+      
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+      
+      document.getElementById('days').textContent = days.toString().padStart(2, '0');
+      document.getElementById('hours').textContent = hours.toString().padStart(2, '0');
+      document.getElementById('minutes').textContent = minutes.toString().padStart(2, '0');
+      document.getElementById('seconds').textContent = seconds.toString().padStart(2, '0');
+    }
+    
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    // ===== SCROLL REVEAL ANIMATION =====
+    const revealElements = document.querySelectorAll('.reveal');
+    
+    const revealOnScroll = () => {
+      revealElements.forEach(element => {
+        const elementTop = element.getBoundingClientRect().top;
+        const windowHeight = window.innerHeight;
+        
+        if (elementTop < windowHeight - 100) {
+          element.classList.add('visible');
+        }
+      });
+    };
+    
+    window.addEventListener('scroll', revealOnScroll);
+    revealOnScroll();
+
+    // ===== NAVBAR SCROLL EFFECT =====
+    const navbar = document.getElementById('navbar');
+    
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        navbar.classList.add('nav-scrolled');
+      } else {
+        navbar.classList.remove('nav-scrolled');
+      }
+    });
+
+    // ===== MOBILE MENU TOGGLE =====
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    
+    function closeMobile() {
+      mobileMenu.classList.add('hidden');
+    }
+
+    // ===== CURSOR GLOW EFFECT =====
+    const cursorGlow = document.querySelector('.cursor-glow');
+    
+    document.addEventListener('mousemove', (e) => {
+      cursorGlow.style.left = `${e.clientX}px`;
+      cursorGlow.style.top = `${e.clientY}px`;
+      cursorGlow.style.opacity = '1';
+    });
+    
+    document.addEventListener('mouseleave', () => {
+      cursorGlow.style.opacity = '0';
+    });
+
+    // ===== PARALLAX MOUSE EFFECT =====
+    document.addEventListener('mousemove', (e) => {
+      const x = e.clientX / window.innerWidth * 20 - 10;
+      const y = e.clientY / window.innerHeight * 20 - 10;
+      
+      const crescent3d = document.querySelector('.crescent-3d');
+      if (crescent3d) {
+        crescent3d.style.transform = `translateX(${x}px) translateY(${y}px) rotateY(${x}deg) rotateX(${y}deg)`;
+      }
+    });
+
+    // ===== SMOOTH SCROLL FOR NAV LINKS =====
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+        }
+      });
+    });
+
+    // ===== TILT EFFECT FOR CARDS =====
+    const cards = document.querySelectorAll('.glass-card, .wish-card, .gallery-item, .prayer-card, .countdown-box');
+    
+    cards.forEach(card => {
+      card.addEventListener('mousemove', (e) => {
+        const rect = card.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        
+        const centerX = rect.width / 2;
+        const centerY = rect.height / 2;
+        
+        const rotateX = (y - centerY) / 10;
+        const rotateY = (centerX - x) / 10;
+        
+        card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.02, 1.02, 1.02)`;
+      });
+      
+      card.addEventListener('mouseleave', () => {
+        card.style.transform = 'perspective(1000px) rotateX(0) rotateY(0) scale3d(1, 1, 1)';
+      });
+    });
+
+    // ===== SHOOTING STARS =====
+    function createShootingStar() {
+      const star = document.createElement('div');
+      star.style.position = 'fixed';
+      star.style.width = '4px';
+      star.style.height = '4px';
+      star.style.background = 'rgba(255, 255, 255, 0.8)';
+      star.style.borderRadius = '50%';
+      star.style.boxShadow = '0 0 10px 2px rgba(255, 255, 255, 0.5)';
+      star.style.left = `${Math.random() * 100}%`;
+      star.style.top = `${Math.random() * 30 + 10}%`;
+      star.style.zIndex = '999';
+      star.style.pointerEvents = 'none';
+      star.style.animation = `shootingStar 1s ease-out forwards`;
+      
+      document.body.appendChild(star);
+      
+      setTimeout(() => {
+        star.remove();
+      }, 1000);
+    }
+    
+    // Add shooting star animation to stylesheet
+    const style = document.createElement('style');
+    style.textContent = `
+      @keyframes shootingStar {
+        0% {
+          transform: translateY(0) translateX(0);
+          opacity: 1;
+        }
+        100% {
+          transform: translateY(500px) translateX(200px);
+          opacity: 0;
+        }
+      }
+    `;
+    document.head.appendChild(style);
+    
+    setInterval(createShootingStar, 3000);
+
+    // ===== INITIAL LOAD ANIMATION =====
+    window.addEventListener('load', () => {
+      document.body.classList.add('loaded');
+    });
+  </script>
+</body>
+</html>
